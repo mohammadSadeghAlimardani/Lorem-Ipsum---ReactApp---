@@ -1,0 +1,53 @@
+.app {
+    padding: 8rem 0;
+    text-align: center;
+    background-color: var(--White-To-Cream-2);
+    width: 100%;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+        sans-serif;
+}
+.app .app-container {
+    max-width: 768px;
+    margin: 0 auto;
+}
+@media screen and (max-width: 840px) {
+    .app .app-container {
+        max-width: 480px;
+    }
+}
+@media screen and (max-width: 567px) {
+    .app .app-container {
+        width: 90%;
+    }
+}
+.app .app-container h2 {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+form {
+    margin-top: 1rem;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+form label {
+    letter-spacing: 0.5px;
+}
+form input {
+    font-size: 1.25rem;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0.25rem 0.5rem;
+    width: 3rem;
+    border: none;
+    background-color: var(--White-To-Black-3);
+}
+form input:focus {
+    outline: none;
+}
+
+.app .app-container p {
+    text-align: left;
+    margin: 1rem 0;
+}
